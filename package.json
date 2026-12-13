@@ -1,0 +1,25 @@
+{
+  "name": "mug-store-taste-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "@fontsource/instrument-serif": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "vite": "^7",
+    "typescript": "^5.9",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "@vitejs/plugin-react": "^5"
+  }
+}
